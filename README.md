@@ -7,7 +7,7 @@ ETH and XRP.
 
 **Working paper:** [Where Price Goes Is Not How to Profit: Testing "Liquidity
 Magnet" Price Levels in Bitcoin Perpetual Futures](paper/Magnet_Levels_BTC_Null_Result_Tariq_2026.pdf)
-(Rayan Tariq, 2026), DOI [10.5281/zenodo.23965420](https://doi.org/10.5281/zenodo.23965420)
+(Rayan Tariq, 2026), [SSRN 7727838](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7727838), DOI [10.5281/zenodo.23965420](https://doi.org/10.5281/zenodo.23965420)
 
 ## Findings
 
